@@ -156,8 +156,6 @@ st.markdown("""
   <h1>Medical and Molecular Evidence Workspace</h1>
   <p>Review sourced health information, examine molecular structures and see
   exactly how every answer was produced.</p>
-  <div class="chips"><span class="chip">Reviewed public sources</span>
-  <span class="chip">Computed chemistry</span><span class="chip">Full audit trail</span></div>
 </div>
 """, unsafe_allow_html=True)
 
