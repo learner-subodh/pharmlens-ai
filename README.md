@@ -1,7 +1,5 @@
 # PharmLens AI
 
-**A Colab-first, public-evidence research intelligence prototype for a GSK Staff AI FDE interview.**
-
 PharmLens demonstrates bounded agentic routing, source-backed medical education,
 descriptive molecular identity, safe abstention, per-thread state, reproducible
 software evaluations and observability. It does **not** generate or optimize
