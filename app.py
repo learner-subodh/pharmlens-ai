@@ -155,12 +155,8 @@ if st.session_state.get("graph_signature") != configuration:
 
 st.markdown("""
 <div class="lens-hero">
-  <div class="lens-label">PharmLens AI &nbsp;·&nbsp; Research demonstration</div>
-  <h1>Medical and Molecular Evidence Workspace</h1>
-  <p>Review sourced health information, examine molecular structures and see
-  exactly how every answer was produced.</p>
-  <div class="chips"><span class="chip">Reviewed public sources</span>
-  <span class="chip">Computed chemistry</span><span class="chip">Full audit trail</span></div>
+  <h1>PharmLens AI: Traceable Intelligence for Pharmaceutical Research</h1>
+  <p>Explore reviewed medical evidence, molecular structures and synthesis routes, with every answer auditable from source to conclusion.</p>
 </div>
 """, unsafe_allow_html=True)
 
