@@ -97,7 +97,7 @@ MAX_HISTORY = 20
 
 with st.sidebar:
     st.markdown('<div class="brand"><div class="brand-mark">🔬</div><div class="brand-name">PharmLens AI</div></div>'
-                '<div class="brand-tag">Traceable intelligence for pharmaceutical research</div>', unsafe_allow_html=True)
+                '<div class="brand-tag">Traceable Intelligence for Pharmaceutical Research</div>', unsafe_allow_html=True)
     st.divider()
     st.markdown('<div class="side-title">Data and inference</div>', unsafe_allow_html=True)
     enable_inference = flag("PHARMLENS_ENABLE_LIVE_INFERENCE")
